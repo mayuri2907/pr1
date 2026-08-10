@@ -18,7 +18,7 @@ function App() {
         </p>
 
         <button className="mt-6 px-6 py-3 bg-cyan-500 hover:bg-cyan-600 text-black font-semibold rounded-lg">
-          Get Started
+          Get Started....
         </button>
 
       </div>
